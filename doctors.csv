@@ -1,0 +1,20 @@
+Name,Specialization,Disease,Timing
+Dr Sharma,Cardiologist,Chest pain;Heart attack;High BP,10AM-2PM
+Dr Verma,Cardiologist,Arrhythmia;Heart failure,11AM-3PM
+Dr Mehta,Dentist,Tooth pain;Cavity;Gum infection,2PM-6PM
+Dr Singh,Dentist,Tooth decay;Bad breath,3PM-7PM
+Dr Khan,Neurologist,Headache;Migraine;Brain disorder,11AM-3PM
+Dr Iyer,Neurologist,Epilepsy;Stroke;Memory loss,12PM-4PM
+Dr Patel,Orthopedic,Bone fracture;Joint pain;Back pain,9AM-1PM
+Dr Reddy,Orthopedic,Arthritis;Knee pain,10AM-2PM
+Dr Gupta,General Physician,Fever;Cold;Cough,9AM-5PM
+Dr Das,General Physician,Viral infection;Weakness,10AM-4PM
+Dr Nair,Dermatologist,Skin rash;Acne;Allergy,11AM-3PM
+Dr Kapoor,Dermatologist,Eczema;Psoriasis,12PM-4PM
+Dr Bose,Pediatrician,Child fever;Vaccination;Growth issues,10AM-2PM
+Dr Joshi,Pediatrician,Child infection;Nutrition issues,11AM-3PM
+Dr Malhotra,Gynecologist,Pregnancy;Menstrual issues,10AM-2PM
+Dr Rao,Gynecologist,Hormonal imbalance;PCOS,11AM-3PM
+Dr Ali,ENT Specialist,Ear pain;Throat infection;Sinus,9AM-1PM
+Dr Thomas,ENT Specialist,Hearing loss;Nose blockage,10AM-2PM
+Dr Sen,Ophthalmologist,Eye pain;Vision problem,11AM-3PM
